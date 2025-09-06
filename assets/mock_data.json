@@ -1,0 +1,33 @@
+{
+  "events": [
+    {
+      "id": "1",
+      "name": "Event Name #1",
+      "thumbnailUrl": "https://www.cvent.com/sites/default/files/image/2022-08/empty%20vintage%20moving%20theater%20venue%20type.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Event Name #2",
+      "thumbnailUrl": "https://images.squarespace-cdn.com/content/v1/60da576b8b440e12699c9263/a1585c52-7de9-4175-9af8-12ce1b26e386/20210915-110858-OVATION-02944+%281%29.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Event Name #3",
+      "thumbnailUrl": "https://images.squarespace-cdn.com/content/v1/5c53611a0cf57d7ce300be61/1629951828536-GCC1IOMAPUXZMSY4KEO6/Engaged-NanazAndrew-compressed.jpg"
+    }
+  ],
+  "photos": {
+    "1": [
+      { "id": "p1", "imageUrl": "https://www.cvent.com/sites/default/files/image/2022-08/empty%20vintage%20moving%20theater%20venue%20type.jpg" },
+      { "id": "p2", "imageUrl": "https://www.cvent.com/sites/default/files/image/2022-08/empty%20vintage%20moving%20theater%20venue%20type.jpg" }
+    ],
+    "2": [
+      { "id": "p3", "imageUrl": "https://images.squarespace-cdn.com/content/v1/60da576b8b440e12699c9263/a1585c52-7de9-4175-9af8-12ce1b26e386/20210915-110858-OVATION-02944+%281%29.jpg" },
+      { "id": "p4", "imageUrl": "https://images.squarespace-cdn.com/content/v1/60da576b8b440e12699c9263/a1585c52-7de9-4175-9af8-12ce1b26e386/20210915-110858-OVATION-02944+%281%29.jpg" }
+    ],
+    "3": [
+      { "id": "p5", "imageUrl": "https://images.squarespace-cdn.com/content/v1/5c53611a0cf57d7ce300be61/1629951828536-GCC1IOMAPUXZMSY4KEO6/Engaged-NanazAndrew-compressed.jpg" },
+      { "id": "p6", "imageUrl": "https://images.squarespace-cdn.com/content/v1/5c53611a0cf57d7ce300be61/1629951828536-GCC1IOMAPUXZMSY4KEO6/Engaged-NanazAndrew-compressed.jpg" }
+    ]
+  }
+}
